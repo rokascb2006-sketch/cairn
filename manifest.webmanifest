@@ -1,0 +1,12 @@
+{
+  "name": "Cairn",
+  "short_name": "Cairn",
+  "description": "Mark the trail. Split the bill.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070c0a",
+  "theme_color": "#070c0a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

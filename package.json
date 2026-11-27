@@ -1,0 +1,11 @@
+{
+  "name": "cairn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mark the trail. Split the bill. A zoomable map for group trip expenses.",
+  "scripts": {
+    "start": "python3 serve.py 5273",
+    "test": "node test/money.test.js"
+  }
+}
